@@ -1,0 +1,35 @@
+# macOS files
+.DS_Store
+
+# build folders
+build/
+bin/
+out/
+
+# compiled executables
+*.out
+*.exe
+*.app
+*.o
+*.obj
+*.so
+*.a
+*.dylib
+
+# CMake files (if used)
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/ 
+
+# Visual Studio / IDE files
+.vscode/
+.idea/
+*.vcxproj*
+*.sln
+
+# logs
+*.log
+
+# temporary files
+*.tmp
+*.swp
